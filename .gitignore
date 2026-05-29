@@ -1,0 +1,15 @@
+# Compilados MQL5
+*.ex5
+*.ex4
+
+# Reportes generados
+*.html
+Reporte_Magic.html
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
